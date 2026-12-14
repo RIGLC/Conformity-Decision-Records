@@ -4,7 +4,7 @@ Verifieer per element van Bijlage IV of het aanwezig is in het technisch dossier
 
 | Bijlage IV-element | Vindplaats | Status |
 |---|---|---|
-| Systeembeschrijving — naam, versie, doel, distributiewijze, hardware-eisen | Bijv.: CDR Tech doc, Modelcard | ☐ Aanwezig · ☐ Ontbreekt · ☐ n.v.t. |
+| Systeembeschrijving naam, versie, doel, distributiewijze, hardware-eisen | Bijv.: CDR Tech doc, Modelcard | ☐ Aanwezig · ☐ Ontbreekt · ☐ n.v.t. |
 | Architectuur, algoritmen, trainingsdata en computerbronnen | Bijv.: Modelcard, CDR Art. 10 | ☐ Aanwezig · ☐ Ontbreekt · ☐ n.v.t. |
 | Monitoring en prestatiedrempels (KPI's, anomaliedetectie) | Bijv.: CDR Art. 15, CDR Art. 72 | ☐ Aanwezig · ☐ Ontbreekt · ☐ n.v.t. |
 | Geschiktheid van de gedefinieerde prestatieparameters | Bijv.: CDR Art. 15 | ☐ Aanwezig · ☐ Ontbreekt · ☐ n.v.t. |
